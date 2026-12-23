@@ -1,0 +1,141 @@
+{
+  "event_name": "Standard Grand Event",
+  "currency": "INR",
+  "categories": {
+    "venue": {
+      "pricing_type": "fixed",
+      "options": [
+        {
+          "tier": "Basic",
+          "min_cost": 50000,
+          "base_cost": 65000,
+          "max_cost": 80000,
+          "risk_score": 2,
+          "quality_score": 4
+        },
+        {
+          "tier": "Economy Plus",
+          "min_cost": 75000,
+          "base_cost": 90000,
+          "max_cost": 110000,
+          "risk_score": 3,
+          "quality_score": 5
+        },
+        {
+          "tier": "Standard",
+          "min_cost": 100000,
+          "base_cost": 120000,
+          "max_cost": 150000,
+          "risk_score": 4,
+          "quality_score": 7
+        },
+        {
+          "tier": "Premium",
+          "min_cost": 150000,
+          "base_cost": 185000,
+          "max_cost": 230000,
+          "risk_score": 6,
+          "quality_score": 9
+        },
+        {
+          "tier": "Luxury",
+          "min_cost": 200000,
+          "base_cost": 250000,
+          "max_cost": 310000,
+          "risk_score": 7,
+          "quality_score": 10
+        }
+      ]
+    },
+    "catering": {
+      "pricing_type": "per_guest",
+      "options": [
+        {
+          "tier": "Basic",
+          "min_cost": 400,
+          "base_cost": 500,
+          "max_cost": 600,
+          "risk_score": 3,
+          "quality_score": 4
+        },
+        {
+          "tier": "Economy Plus",
+          "min_cost": 550,
+          "base_cost": 650,
+          "max_cost": 800,
+          "risk_score": 4,
+          "quality_score": 5
+        },
+        {
+          "tier": "Standard",
+          "min_cost": 700,
+          "base_cost": 850,
+          "max_cost": 1050,
+          "risk_score": 5,
+          "quality_score": 7
+        },
+        {
+          "tier": "Premium",
+          "min_cost": 950,
+          "base_cost": 1200,
+          "max_cost": 1500,
+          "risk_score": 7,
+          "quality_score": 9
+        },
+        {
+          "tier": "Luxury",
+          "min_cost": 1200,
+          "base_cost": 1500,
+          "max_cost": 1900,
+          "risk_score": 8,
+          "quality_score": 10
+        }
+      ]
+    },
+    "decor": {
+      "pricing_type": "fixed",
+      "options": [
+        {
+          "tier": "Basic",
+          "min_cost": 25000,
+          "base_cost": 35000,
+          "max_cost": 45000,
+          "risk_score": 3,
+          "quality_score": 4
+        },
+        {
+          "tier": "Economy Plus",
+          "min_cost": 40000,
+          "base_cost": 55000,
+          "max_cost": 70000,
+          "risk_score": 4,
+          "quality_score": 5
+        },
+        {
+          "tier": "Standard",
+          "min_cost": 60000,
+          "base_cost": 80000,
+          "max_cost": 110000,
+          "risk_score": 6,
+          "quality_score": 7
+        },
+        {
+          "tier": "Premium",
+          "min_cost": 95000,
+          "base_cost": 125000,
+          "max_cost": 165000,
+          "risk_score": 7,
+          "quality_score": 9
+        },
+        {
+          "tier": "Luxury",
+          "min_cost": 130000,
+          "base_cost": 170000,
+          "max_cost": 220000,
+          "risk_score": 8,
+          "quality_score": 10
+        }
+      ]
+    }
+  }
+}
