@@ -6,7 +6,7 @@
       "pricing_type": "fixed",
       "options": [
         {
-          "tier": "Open Terrace 3BHK Pool Birthday set offered by Saroj Jain Vatika",
+          "tier": "Open Terrace 3BHK Pool Birthday set offered by Saroj Jain Vatika (Delhi NCR)",
           "min_cost": 35000,
           "base_cost": 38000,
           "max_cost": 45000,
@@ -14,7 +14,7 @@
           "quality_score": 3
         },
         {
-          "tier": "Rooftop and Cabana Venue-Only set offered by Kzar Banquet",
+          "tier": "Rooftop and Cabana Venue-Only set offered by Kzar Banquet (Kolkata)",
           "min_cost": 39999,
           "base_cost": 48000,
           "max_cost": 60000,
@@ -22,7 +22,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Nikunja 6-Hour Banquet set offered by Pradhan Banquet",
+          "tier": "Nikunja 6-Hour Banquet set offered by Pradhan Banquet (Kolkata)",
           "min_cost": 50000,
           "base_cost": 58000,
           "max_cost": 72000,
@@ -30,7 +30,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Marriage Garden Day Rental set offered by L R Marriage Garden",
+          "tier": "Marriage Garden Day Rental set offered by L R Marriage Garden (Jaipur)",
           "min_cost": 50000,
           "base_cost": 55000,
           "max_cost": 68000,
@@ -38,7 +38,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Banquet Hall Function set offered by Krishna Vatika",
+          "tier": "Banquet Hall Function set offered by Krishna Vatika (Kolkata)",
           "min_cost": 60000,
           "base_cost": 65000,
           "max_cost": 80000,
@@ -46,7 +46,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Pool and Lawn Birthday (no tent) set offered by Saroj Jain Vatika",
+          "tier": "Pool and Lawn Birthday (no tent) set offered by Saroj Jain Vatika (Delhi NCR)",
           "min_cost": 70000,
           "base_cost": 75000,
           "max_cost": 85000,
@@ -54,7 +54,7 @@
           "quality_score": 5
         },
         {
-          "tier": "5th Floor Venue-Only set offered by Kzar Banquet",
+          "tier": "5th Floor Venue-Only set offered by Kzar Banquet (Kolkata)",
           "min_cost": 74999,
           "base_cost": 88000,
           "max_cost": 110000,
@@ -62,7 +62,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Lawn Day Rental set offered by Shravan Palace Marriage Garden",
+          "tier": "Lawn Day Rental set offered by Shravan Palace Marriage Garden (Jaipur)",
           "min_cost": 70000,
           "base_cost": 75000,
           "max_cost": 90000,
@@ -70,7 +70,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Haldi-Mehendi Pool and Lawn with Tent set offered by Saroj Jain Vatika",
+          "tier": "Haldi-Mehendi Pool and Lawn with Tent set offered by Saroj Jain Vatika (Delhi NCR)",
           "min_cost": 100000,
           "base_cost": 115000,
           "max_cost": 130000,
@@ -78,7 +78,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Lawn Day Rental set offered by Katariya Marriage Garden",
+          "tier": "Lawn Day Rental set offered by Katariya Marriage Garden (Jaipur)",
           "min_cost": 100000,
           "base_cost": 110000,
           "max_cost": 135000,
@@ -86,7 +86,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Hall and Lawn Day Rental set offered by Raj Marriage Garden",
+          "tier": "Hall and Lawn Day Rental set offered by Raj Marriage Garden (Jaipur)",
           "min_cost": 135000,
           "base_cost": 150000,
           "max_cost": 175000,
@@ -94,7 +94,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Silver Venue plus Basic Decor set offered by Samruddhi Convention",
+          "tier": "Silver Venue plus Basic Decor set offered by Samruddhi Convention (City not confirmed)",
           "min_cost": 150000,
           "base_cost": 165000,
           "max_cost": 195000,
@@ -102,7 +102,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Lawn and Banquet Function set offered by Bijay Manzil",
+          "tier": "Lawn and Banquet Function set offered by Bijay Manzil (Kolkata)",
           "min_cost": 195000,
           "base_cost": 210000,
           "max_cost": 250000,
@@ -110,7 +110,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Farmhouse Function set offered by Cedar Pavilion",
+          "tier": "Farmhouse Function set offered by Cedar Pavilion (Bangalore)",
           "min_cost": 230000,
           "base_cost": 250000,
           "max_cost": 295000,
@@ -118,7 +118,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Banquet and Lawn Function set offered by Kanasu Venue",
+          "tier": "Banquet and Lawn Function set offered by Kanasu Venue (Bangalore)",
           "min_cost": 250000,
           "base_cost": 275000,
           "max_cost": 325000,
@@ -126,7 +126,7 @@
           "quality_score": 8
         },
         {
-          "tier": "Convention Hall and Lawn set offered by Siyara Convention",
+          "tier": "Convention Hall and Lawn set offered by Siyara Convention (Hyderabad)",
           "min_cost": 400000,
           "base_cost": 440000,
           "max_cost": 520000,
@@ -134,7 +134,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Luxury Boutique Resort Function set offered by The Vanya",
+          "tier": "Luxury Boutique Resort Function set offered by The Vanya (Bangalore)",
           "min_cost": 700000,
           "base_cost": 770000,
           "max_cost": 900000,
@@ -147,7 +147,7 @@
       "pricing_type": "per_guest",
       "options": [
         {
-          "tier": "Veg Package 1 set offered by BookTheParty",
+          "tier": "Veg Package 1 set offered by BookTheParty (Hyderabad)",
           "min_cost": 300,
           "base_cost": 330,
           "max_cost": 380,
@@ -155,7 +155,7 @@
           "quality_score": 3
         },
         {
-          "tier": "Basic Wedding set offered by Sukhdev Caterers",
+          "tier": "Basic Wedding set offered by Sukhdev Caterers (Bangalore)",
           "min_cost": 550,
           "base_cost": 625,
           "max_cost": 700,
@@ -163,7 +163,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Silver Non-Veg set offered by BookTheParty",
+          "tier": "Silver Non-Veg set offered by BookTheParty (Hyderabad)",
           "min_cost": 600,
           "base_cost": 650,
           "max_cost": 720,
@@ -171,7 +171,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Silver Catering set offered by Mukesh Caterers",
+          "tier": "Silver Catering set offered by Mukesh Caterers (Delhi)",
           "min_cost": 650,
           "base_cost": 725,
           "max_cost": 800,
@@ -179,7 +179,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Silver Wedding set offered by Aadhya Caterers",
+          "tier": "Silver Wedding set offered by Aadhya Caterers (Hyderabad)",
           "min_cost": 700,
           "base_cost": 800,
           "max_cost": 900,
@@ -187,7 +187,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Silver Wedding set offered by Sukhdev Caterers",
+          "tier": "Silver Wedding set offered by Sukhdev Caterers (Bangalore)",
           "min_cost": 750,
           "base_cost": 850,
           "max_cost": 950,
@@ -195,7 +195,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Maharani set offered by New Bhojon",
+          "tier": "Maharani set offered by New Bhojon (Kolkata)",
           "min_cost": 880,
           "base_cost": 920,
           "max_cost": 1000,
@@ -203,7 +203,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Nawabi set offered by Lemerian",
+          "tier": "Nawabi set offered by Lemerian (Hyderabad)",
           "min_cost": 899,
           "base_cost": 945,
           "max_cost": 1050,
@@ -211,7 +211,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Gold Wedding set offered by Sukhdev Caterers",
+          "tier": "Gold Wedding set offered by Sukhdev Caterers (Bangalore)",
           "min_cost": 1000,
           "base_cost": 1125,
           "max_cost": 1250,
@@ -219,7 +219,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Panchobyanjan set offered by New Bhojon",
+          "tier": "Panchobyanjan set offered by New Bhojon (Kolkata)",
           "min_cost": 1100,
           "base_cost": 1155,
           "max_cost": 1250,
@@ -227,7 +227,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Gold Wedding set offered by Aadhya Caterers",
+          "tier": "Gold Wedding set offered by Aadhya Caterers (Hyderabad)",
           "min_cost": 1000,
           "base_cost": 1200,
           "max_cost": 1400,
@@ -235,7 +235,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Nizam set offered by Lemerian",
+          "tier": "Nizam set offered by Lemerian (Hyderabad)",
           "min_cost": 1299,
           "base_cost": 1365,
           "max_cost": 1500,
@@ -243,7 +243,7 @@
           "quality_score": 8
         },
         {
-          "tier": "Thakur Barir set offered by New Bhojon",
+          "tier": "Thakur Barir set offered by New Bhojon (Kolkata)",
           "min_cost": 1450,
           "base_cost": 1525,
           "max_cost": 1650,
@@ -251,7 +251,7 @@
           "quality_score": 8
         },
         {
-          "tier": "Premium Wedding set offered by Sukhdev Caterers",
+          "tier": "Premium Wedding set offered by Sukhdev Caterers (Bangalore)",
           "min_cost": 1300,
           "base_cost": 1550,
           "max_cost": 1800,
@@ -259,7 +259,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Elahi set offered by New Bhojon",
+          "tier": "Elahi set offered by New Bhojon (Kolkata)",
           "min_cost": 1655,
           "base_cost": 1740,
           "max_cost": 1900,
@@ -267,7 +267,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Platinum Wedding set offered by Aadhya Caterers",
+          "tier": "Platinum Wedding set offered by Aadhya Caterers (Hyderabad)",
           "min_cost": 1500,
           "base_cost": 1800,
           "max_cost": 2200,
@@ -275,7 +275,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Bonedi Barir set offered by New Bhojon",
+          "tier": "Bonedi Barir set offered by New Bhojon (Kolkata)",
           "min_cost": 2777,
           "base_cost": 2915,
           "max_cost": 3150,
@@ -288,7 +288,7 @@
       "pricing_type": "fixed",
       "options": [
         {
-          "tier": "Haldi and Mehndi Setup set offered by MG Decorators",
+          "tier": "Haldi and Mehndi Setup set offered by MG Decorators (Kolkata)",
           "min_cost": 6000,
           "base_cost": 7000,
           "max_cost": 9000,
@@ -296,7 +296,7 @@
           "quality_score": 3
         },
         {
-          "tier": "Premium Birthday set offered by MG Decorators",
+          "tier": "Premium Birthday set offered by MG Decorators (Kolkata)",
           "min_cost": 18000,
           "base_cost": 22000,
           "max_cost": 28000,
@@ -304,7 +304,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Banquet Hall set offered by MG Decorators",
+          "tier": "Banquet Hall set offered by MG Decorators (Kolkata)",
           "min_cost": 20000,
           "base_cost": 26000,
           "max_cost": 35000,
@@ -312,7 +312,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Wedding Floral Starter set offered by Fortunate Events",
+          "tier": "Wedding Floral Starter set offered by Fortunate Events (Kolkata)",
           "min_cost": 25000,
           "base_cost": 32000,
           "max_cost": 45000,
@@ -320,7 +320,7 @@
           "quality_score": 4
         },
         {
-          "tier": "Complete Wedding set offered by MG Decorators",
+          "tier": "Complete Wedding set offered by MG Decorators (Kolkata)",
           "min_cost": 50000,
           "base_cost": 62000,
           "max_cost": 80000,
@@ -328,7 +328,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Mandap and Reception set offered by First Look Decoration",
+          "tier": "Mandap and Reception set offered by First Look Decoration (Kolkata)",
           "min_cost": 50000,
           "base_cost": 65000,
           "max_cost": 90000,
@@ -336,7 +336,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Indoor Wedding set offered by Mosaic Pro",
+          "tier": "Indoor Wedding set offered by Mosaic Pro (Bangalore)",
           "min_cost": 60000,
           "base_cost": 72000,
           "max_cost": 95000,
@@ -344,7 +344,7 @@
           "quality_score": 5
         },
         {
-          "tier": "Indoor Celebration set offered by Sri Vayuputra Events",
+          "tier": "Indoor Celebration set offered by Sri Vayuputra Events (Bangalore)",
           "min_cost": 70000,
           "base_cost": 82000,
           "max_cost": 105000,
@@ -352,7 +352,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Indoor Wedding set offered by We Plan For You",
+          "tier": "Indoor Wedding set offered by We Plan For You (Bangalore)",
           "min_cost": 80000,
           "base_cost": 95000,
           "max_cost": 120000,
@@ -360,7 +360,7 @@
           "quality_score": 6
         },
         {
-          "tier": "Silver Leaf Indoor set offered by The Fusion Decor",
+          "tier": "Silver Leaf Indoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 175000,
           "base_cost": 240000,
           "max_cost": 350000,
@@ -368,7 +368,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Grand Indoor Wedding set offered by We WOW Weddings",
+          "tier": "Grand Indoor Wedding set offered by We WOW Weddings (Bangalore)",
           "min_cost": 200000,
           "base_cost": 240000,
           "max_cost": 300000,
@@ -376,7 +376,7 @@
           "quality_score": 7
         },
         {
-          "tier": "Silver Leaf Outdoor set offered by The Fusion Decor",
+          "tier": "Silver Leaf Outdoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 350000,
           "base_cost": 420000,
           "max_cost": 500000,
@@ -384,7 +384,7 @@
           "quality_score": 8
         },
         {
-          "tier": "Gold Wrap Indoor set offered by The Fusion Decor",
+          "tier": "Gold Wrap Indoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 350000,
           "base_cost": 450000,
           "max_cost": 600000,
@@ -392,7 +392,7 @@
           "quality_score": 8
         },
         {
-          "tier": "Signature Design set offered by Panigrahana",
+          "tier": "Signature Design set offered by Panigrahana (Bangalore)",
           "min_cost": 500000,
           "base_cost": 600000,
           "max_cost": 800000,
@@ -400,7 +400,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Gold Wrap Outdoor set offered by The Fusion Decor",
+          "tier": "Gold Wrap Outdoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 500000,
           "base_cost": 600000,
           "max_cost": 750000,
@@ -408,7 +408,7 @@
           "quality_score": 9
         },
         {
-          "tier": "Platinum Saga Indoor set offered by The Fusion Decor",
+          "tier": "Platinum Saga Indoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 600000,
           "base_cost": 750000,
           "max_cost": 950000,
@@ -416,7 +416,7 @@
           "quality_score": 10
         },
         {
-          "tier": "Platinum Saga Outdoor set offered by The Fusion Decor",
+          "tier": "Platinum Saga Outdoor set offered by The Fusion Decor (Delhi NCR)",
           "min_cost": 750000,
           "base_cost": 900000,
           "max_cost": 1200000,

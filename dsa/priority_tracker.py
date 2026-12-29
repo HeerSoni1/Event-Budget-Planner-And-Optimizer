@@ -5,24 +5,20 @@ import heapq
 class PriorityTracker:
 
     def get_top_cost_drivers(self, proposal, k=3):
-     
+
         heap = []
 
         for category, item in proposal.items():
-            base_cost = item["base_cost"]
+            base_cost = item["scaled_costs"]["base_cost"]
 
             heapq.heappush(heap, (-base_cost, category))
 
-   
         result = []
 
         for i in range(min(k, len(heap))):
             negative_cost, category = heapq.heappop(heap)
 
-            result.append({
-                "category": category,
-                "base_cost": -negative_cost
-            })
+            result.append((-negative_cost, category))
 
         return result
 
@@ -30,21 +26,16 @@ class PriorityTracker:
 
         heap = []
 
-
         for category, item in proposal.items():
             risk_score = item["risk_score"]
 
             heapq.heappush(heap, (-risk_score, category))
 
- 
         result = []
 
         for i in range(min(k, len(heap))):
             negative_risk, category = heapq.heappop(heap)
 
-            result.append({
-                "category": category,
-                "risk_score": -negative_risk
-            })
+            result.append((-negative_risk, category))
 
         return result
