@@ -1,4 +1,3 @@
-
 import json
 
 
@@ -14,11 +13,36 @@ class EventCatalog:
     def get_categories(self):
         return list(self.categories.keys())
 
+    def get_cities(self):
+        cities = set()
+
+        for category in self.categories:
+            for option in self.get_options(category):
+                cities.add(option["city"])
+
+        return sorted(cities)
+
     def get_options(self, category):
         if category not in self.categories:
             raise KeyError(f"Category '{category}' does not exist.")
 
         return self.categories[category]["options"]
+
+    def get_valid_options(self, category, city, guest_count):
+        valid = []
+
+        for option in self.get_options(category):
+            if option["city"].lower() != city.lower():
+                continue
+
+            # capacity missing or null means "not known", so the option is kept
+            capacity = option.get("capacity")
+            if capacity is not None and capacity < guest_count:
+                continue
+
+            valid.append(option)
+
+        return valid
 
     def get_pricing_type(self, category):
         if category not in self.categories:

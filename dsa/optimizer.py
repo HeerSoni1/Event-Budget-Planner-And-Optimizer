@@ -46,6 +46,7 @@ class BudgetOptimizer:
         total_budget: float,
         guest_count: int,
         priorities: dict,
+        city: str,
         min_quality: int = 1
     ) -> dict:
         
@@ -54,18 +55,24 @@ class BudgetOptimizer:
         category_choices = []
         for cat in categories:
             valid_opts = []
-            for opt in self.catalog.get_options(cat):
+            for opt in self.catalog.get_valid_options(cat, city, guest_count):
                 if opt["quality_score"] >= min_quality:
                     scaled = self.catalog.calculate_item_cost(cat, opt, guest_count)
                     valid_opts.append({
                         "category": cat,
-                        "tier": opt["tier"],
+                        "name": opt["name"],
+                        "city": opt["city"],
+                        "demo": opt.get("demo", False),
+                        "capacity": opt.get("capacity"),
                         "quality_score": opt["quality_score"],
                         "risk_score": opt["risk_score"],
                         "scaled_costs": scaled
                     })
             if not valid_opts:
-                raise ValueError(f"No options meet min_quality={min_quality} for category '{cat}'.")
+                raise ValueError(
+                    f"No '{cat}' option in {city} for {guest_count} guests "
+                    f"with quality {min_quality} or more."
+                )
             category_choices.append(valid_opts)
 
         modes = ["quality_focused", "low_risk", "budget_saver"]
