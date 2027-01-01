@@ -1,429 +1,2264 @@
 {
-  "event_name": "Standard Grand Event",
-  "currency": "INR",
-  "categories": {
-    "venue": {
-      "pricing_type": "fixed",
-      "options": [
-        {
-          "tier": "Open Terrace 3BHK Pool Birthday set offered by Saroj Jain Vatika (Delhi NCR)",
-          "min_cost": 35000,
-          "base_cost": 38000,
-          "max_cost": 45000,
-          "risk_score": 4,
-          "quality_score": 3
-        },
-        {
-          "tier": "Rooftop and Cabana Venue-Only set offered by Kzar Banquet (Kolkata)",
-          "min_cost": 39999,
-          "base_cost": 48000,
-          "max_cost": 60000,
-          "risk_score": 4,
-          "quality_score": 4
-        },
-        {
-          "tier": "Nikunja 6-Hour Banquet set offered by Pradhan Banquet (Kolkata)",
-          "min_cost": 50000,
-          "base_cost": 58000,
-          "max_cost": 72000,
-          "risk_score": 5,
-          "quality_score": 4
-        },
-        {
-          "tier": "Marriage Garden Day Rental set offered by L R Marriage Garden (Jaipur)",
-          "min_cost": 50000,
-          "base_cost": 55000,
-          "max_cost": 68000,
-          "risk_score": 4,
-          "quality_score": 4
-        },
-        {
-          "tier": "Banquet Hall Function set offered by Krishna Vatika (Kolkata)",
-          "min_cost": 60000,
-          "base_cost": 65000,
-          "max_cost": 80000,
-          "risk_score": 3,
-          "quality_score": 6
-        },
-        {
-          "tier": "Pool and Lawn Birthday (no tent) set offered by Saroj Jain Vatika (Delhi NCR)",
-          "min_cost": 70000,
-          "base_cost": 75000,
-          "max_cost": 85000,
-          "risk_score": 4,
-          "quality_score": 5
-        },
-        {
-          "tier": "5th Floor Venue-Only set offered by Kzar Banquet (Kolkata)",
-          "min_cost": 74999,
-          "base_cost": 88000,
-          "max_cost": 110000,
-          "risk_score": 4,
-          "quality_score": 6
-        },
-        {
-          "tier": "Lawn Day Rental set offered by Shravan Palace Marriage Garden (Jaipur)",
-          "min_cost": 70000,
-          "base_cost": 75000,
-          "max_cost": 90000,
-          "risk_score": 4,
-          "quality_score": 5
-        },
-        {
-          "tier": "Haldi-Mehendi Pool and Lawn with Tent set offered by Saroj Jain Vatika (Delhi NCR)",
-          "min_cost": 100000,
-          "base_cost": 115000,
-          "max_cost": 130000,
-          "risk_score": 5,
-          "quality_score": 6
-        },
-        {
-          "tier": "Lawn Day Rental set offered by Katariya Marriage Garden (Jaipur)",
-          "min_cost": 100000,
-          "base_cost": 110000,
-          "max_cost": 135000,
-          "risk_score": 4,
-          "quality_score": 5
-        },
-        {
-          "tier": "Hall and Lawn Day Rental set offered by Raj Marriage Garden (Jaipur)",
-          "min_cost": 135000,
-          "base_cost": 150000,
-          "max_cost": 175000,
-          "risk_score": 4,
-          "quality_score": 6
-        },
-        {
-          "tier": "Silver Venue plus Basic Decor set offered by Samruddhi Convention (City not confirmed)",
-          "min_cost": 150000,
-          "base_cost": 165000,
-          "max_cost": 195000,
-          "risk_score": 3,
-          "quality_score": 6
-        },
-        {
-          "tier": "Lawn and Banquet Function set offered by Bijay Manzil (Kolkata)",
-          "min_cost": 195000,
-          "base_cost": 210000,
-          "max_cost": 250000,
-          "risk_score": 4,
-          "quality_score": 7
-        },
-        {
-          "tier": "Farmhouse Function set offered by Cedar Pavilion (Bangalore)",
-          "min_cost": 230000,
-          "base_cost": 250000,
-          "max_cost": 295000,
-          "risk_score": 5,
-          "quality_score": 7
-        },
-        {
-          "tier": "Banquet and Lawn Function set offered by Kanasu Venue (Bangalore)",
-          "min_cost": 250000,
-          "base_cost": 275000,
-          "max_cost": 325000,
-          "risk_score": 5,
-          "quality_score": 8
-        },
-        {
-          "tier": "Convention Hall and Lawn set offered by Siyara Convention (Hyderabad)",
-          "min_cost": 400000,
-          "base_cost": 440000,
-          "max_cost": 520000,
-          "risk_score": 5,
-          "quality_score": 9
-        },
-        {
-          "tier": "Luxury Boutique Resort Function set offered by The Vanya (Bangalore)",
-          "min_cost": 700000,
-          "base_cost": 770000,
-          "max_cost": 900000,
-          "risk_score": 7,
-          "quality_score": 10
-        }
-      ]
+ "currency": "INR",
+ "categories": {
+  "venue": {
+   "pricing_type": "fixed",
+   "options": [
+    {
+     "name": "Open Terrace 3BHK Pool set offered by Saroj Jain Vatika",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 35000,
+     "base_cost": 38000,
+     "max_cost": 45000,
+     "risk_score": 4,
+     "quality_score": 3,
+     "capacity": null
     },
-    "catering": {
-      "pricing_type": "per_guest",
-      "options": [
-        {
-          "tier": "Veg Package 1 set offered by BookTheParty (Hyderabad)",
-          "min_cost": 300,
-          "base_cost": 330,
-          "max_cost": 380,
-          "risk_score": 5,
-          "quality_score": 3
-        },
-        {
-          "tier": "Basic Wedding set offered by Sukhdev Caterers (Bangalore)",
-          "min_cost": 550,
-          "base_cost": 625,
-          "max_cost": 700,
-          "risk_score": 3,
-          "quality_score": 4
-        },
-        {
-          "tier": "Silver Non-Veg set offered by BookTheParty (Hyderabad)",
-          "min_cost": 600,
-          "base_cost": 650,
-          "max_cost": 720,
-          "risk_score": 4,
-          "quality_score": 4
-        },
-        {
-          "tier": "Silver Catering set offered by Mukesh Caterers (Delhi)",
-          "min_cost": 650,
-          "base_cost": 725,
-          "max_cost": 800,
-          "risk_score": 3,
-          "quality_score": 5
-        },
-        {
-          "tier": "Silver Wedding set offered by Aadhya Caterers (Hyderabad)",
-          "min_cost": 700,
-          "base_cost": 800,
-          "max_cost": 900,
-          "risk_score": 4,
-          "quality_score": 5
-        },
-        {
-          "tier": "Silver Wedding set offered by Sukhdev Caterers (Bangalore)",
-          "min_cost": 750,
-          "base_cost": 850,
-          "max_cost": 950,
-          "risk_score": 3,
-          "quality_score": 6
-        },
-        {
-          "tier": "Maharani set offered by New Bhojon (Kolkata)",
-          "min_cost": 880,
-          "base_cost": 920,
-          "max_cost": 1000,
-          "risk_score": 2,
-          "quality_score": 6
-        },
-        {
-          "tier": "Nawabi set offered by Lemerian (Hyderabad)",
-          "min_cost": 899,
-          "base_cost": 945,
-          "max_cost": 1050,
-          "risk_score": 3,
-          "quality_score": 6
-        },
-        {
-          "tier": "Gold Wedding set offered by Sukhdev Caterers (Bangalore)",
-          "min_cost": 1000,
-          "base_cost": 1125,
-          "max_cost": 1250,
-          "risk_score": 3,
-          "quality_score": 7
-        },
-        {
-          "tier": "Panchobyanjan set offered by New Bhojon (Kolkata)",
-          "min_cost": 1100,
-          "base_cost": 1155,
-          "max_cost": 1250,
-          "risk_score": 2,
-          "quality_score": 7
-        },
-        {
-          "tier": "Gold Wedding set offered by Aadhya Caterers (Hyderabad)",
-          "min_cost": 1000,
-          "base_cost": 1200,
-          "max_cost": 1400,
-          "risk_score": 4,
-          "quality_score": 7
-        },
-        {
-          "tier": "Nizam set offered by Lemerian (Hyderabad)",
-          "min_cost": 1299,
-          "base_cost": 1365,
-          "max_cost": 1500,
-          "risk_score": 3,
-          "quality_score": 8
-        },
-        {
-          "tier": "Thakur Barir set offered by New Bhojon (Kolkata)",
-          "min_cost": 1450,
-          "base_cost": 1525,
-          "max_cost": 1650,
-          "risk_score": 3,
-          "quality_score": 8
-        },
-        {
-          "tier": "Premium Wedding set offered by Sukhdev Caterers (Bangalore)",
-          "min_cost": 1300,
-          "base_cost": 1550,
-          "max_cost": 1800,
-          "risk_score": 4,
-          "quality_score": 9
-        },
-        {
-          "tier": "Elahi set offered by New Bhojon (Kolkata)",
-          "min_cost": 1655,
-          "base_cost": 1740,
-          "max_cost": 1900,
-          "risk_score": 3,
-          "quality_score": 9
-        },
-        {
-          "tier": "Platinum Wedding set offered by Aadhya Caterers (Hyderabad)",
-          "min_cost": 1500,
-          "base_cost": 1800,
-          "max_cost": 2200,
-          "risk_score": 6,
-          "quality_score": 9
-        },
-        {
-          "tier": "Bonedi Barir set offered by New Bhojon (Kolkata)",
-          "min_cost": 2777,
-          "base_cost": 2915,
-          "max_cost": 3150,
-          "risk_score": 4,
-          "quality_score": 10
-        }
-      ]
+    {
+     "name": "Rooftop and Cabana Venue-Only set offered by Kzar Banquet",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 39999,
+     "base_cost": 48000,
+     "max_cost": 60000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": null
     },
-    "decor": {
-      "pricing_type": "fixed",
-      "options": [
-        {
-          "tier": "Haldi and Mehndi Setup set offered by MG Decorators (Kolkata)",
-          "min_cost": 6000,
-          "base_cost": 7000,
-          "max_cost": 9000,
-          "risk_score": 3,
-          "quality_score": 3
-        },
-        {
-          "tier": "Premium Birthday set offered by MG Decorators (Kolkata)",
-          "min_cost": 18000,
-          "base_cost": 22000,
-          "max_cost": 28000,
-          "risk_score": 4,
-          "quality_score": 4
-        },
-        {
-          "tier": "Banquet Hall set offered by MG Decorators (Kolkata)",
-          "min_cost": 20000,
-          "base_cost": 26000,
-          "max_cost": 35000,
-          "risk_score": 4,
-          "quality_score": 4
-        },
-        {
-          "tier": "Wedding Floral Starter set offered by Fortunate Events (Kolkata)",
-          "min_cost": 25000,
-          "base_cost": 32000,
-          "max_cost": 45000,
-          "risk_score": 5,
-          "quality_score": 4
-        },
-        {
-          "tier": "Complete Wedding set offered by MG Decorators (Kolkata)",
-          "min_cost": 50000,
-          "base_cost": 62000,
-          "max_cost": 80000,
-          "risk_score": 5,
-          "quality_score": 5
-        },
-        {
-          "tier": "Mandap and Reception set offered by First Look Decoration (Kolkata)",
-          "min_cost": 50000,
-          "base_cost": 65000,
-          "max_cost": 90000,
-          "risk_score": 5,
-          "quality_score": 6
-        },
-        {
-          "tier": "Indoor Wedding set offered by Mosaic Pro (Bangalore)",
-          "min_cost": 60000,
-          "base_cost": 72000,
-          "max_cost": 95000,
-          "risk_score": 5,
-          "quality_score": 5
-        },
-        {
-          "tier": "Indoor Celebration set offered by Sri Vayuputra Events (Bangalore)",
-          "min_cost": 70000,
-          "base_cost": 82000,
-          "max_cost": 105000,
-          "risk_score": 5,
-          "quality_score": 6
-        },
-        {
-          "tier": "Indoor Wedding set offered by We Plan For You (Bangalore)",
-          "min_cost": 80000,
-          "base_cost": 95000,
-          "max_cost": 120000,
-          "risk_score": 5,
-          "quality_score": 6
-        },
-        {
-          "tier": "Silver Leaf Indoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 175000,
-          "base_cost": 240000,
-          "max_cost": 350000,
-          "risk_score": 5,
-          "quality_score": 7
-        },
-        {
-          "tier": "Grand Indoor Wedding set offered by We WOW Weddings (Bangalore)",
-          "min_cost": 200000,
-          "base_cost": 240000,
-          "max_cost": 300000,
-          "risk_score": 5,
-          "quality_score": 7
-        },
-        {
-          "tier": "Silver Leaf Outdoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 350000,
-          "base_cost": 420000,
-          "max_cost": 500000,
-          "risk_score": 6,
-          "quality_score": 8
-        },
-        {
-          "tier": "Gold Wrap Indoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 350000,
-          "base_cost": 450000,
-          "max_cost": 600000,
-          "risk_score": 6,
-          "quality_score": 8
-        },
-        {
-          "tier": "Signature Design set offered by Panigrahana (Bangalore)",
-          "min_cost": 500000,
-          "base_cost": 600000,
-          "max_cost": 800000,
-          "risk_score": 6,
-          "quality_score": 9
-        },
-        {
-          "tier": "Gold Wrap Outdoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 500000,
-          "base_cost": 600000,
-          "max_cost": 750000,
-          "risk_score": 6,
-          "quality_score": 9
-        },
-        {
-          "tier": "Platinum Saga Indoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 600000,
-          "base_cost": 750000,
-          "max_cost": 950000,
-          "risk_score": 8,
-          "quality_score": 10
-        },
-        {
-          "tier": "Platinum Saga Outdoor set offered by The Fusion Decor (Delhi NCR)",
-          "min_cost": 750000,
-          "base_cost": 900000,
-          "max_cost": 1200000,
-          "risk_score": 8,
-          "quality_score": 10
-        }
-      ]
+    {
+     "name": "Nikunja 6-Hour Banquet set offered by Pradhan Banquet",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 50000,
+     "base_cost": 58000,
+     "max_cost": 72000,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": null
+    },
+    {
+     "name": "Garden Day Rental set offered by L R Marriage Garden",
+     "city": "Jaipur",
+     "demo": false,
+     "min_cost": 50000,
+     "base_cost": 55000,
+     "max_cost": 68000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": null
+    },
+    {
+     "name": "Banquet Hall Function set offered by Krishna Vatika",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 60000,
+     "base_cost": 65000,
+     "max_cost": 80000,
+     "risk_score": 3,
+     "quality_score": 6,
+     "capacity": null
+    },
+    {
+     "name": "Pool and Lawn (no tent) set offered by Saroj Jain Vatika",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 70000,
+     "base_cost": 75000,
+     "max_cost": 85000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": null
+    },
+    {
+     "name": "5th Floor Venue-Only set offered by Kzar Banquet",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 74999,
+     "base_cost": 88000,
+     "max_cost": 110000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": null
+    },
+    {
+     "name": "Lawn Day Rental set offered by Shravan Palace Marriage Garden",
+     "city": "Jaipur",
+     "demo": false,
+     "min_cost": 70000,
+     "base_cost": 75000,
+     "max_cost": 90000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": null
+    },
+    {
+     "name": "Pool and Lawn with Tent set offered by Saroj Jain Vatika",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 100000,
+     "base_cost": 115000,
+     "max_cost": 130000,
+     "risk_score": 5,
+     "quality_score": 6,
+     "capacity": null
+    },
+    {
+     "name": "Lawn Day Rental set offered by Katariya Marriage Garden",
+     "city": "Jaipur",
+     "demo": false,
+     "min_cost": 100000,
+     "base_cost": 110000,
+     "max_cost": 135000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": null
+    },
+    {
+     "name": "Hall and Lawn Day Rental set offered by Raj Marriage Garden",
+     "city": "Jaipur",
+     "demo": false,
+     "min_cost": 135000,
+     "base_cost": 150000,
+     "max_cost": 175000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": null
+    },
+    {
+     "name": "Lawn and Banquet Function set offered by Bijay Manzil",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 195000,
+     "base_cost": 210000,
+     "max_cost": 250000,
+     "risk_score": 4,
+     "quality_score": 7,
+     "capacity": null
+    },
+    {
+     "name": "Farmhouse Function set offered by Cedar Pavilion",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 230000,
+     "base_cost": 250000,
+     "max_cost": 295000,
+     "risk_score": 5,
+     "quality_score": 7,
+     "capacity": null
+    },
+    {
+     "name": "Banquet and Lawn Function set offered by Kanasu Venue",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 250000,
+     "base_cost": 275000,
+     "max_cost": 325000,
+     "risk_score": 5,
+     "quality_score": 8,
+     "capacity": null
+    },
+    {
+     "name": "Convention Hall and Lawn set offered by Siyara Convention",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 400000,
+     "base_cost": 440000,
+     "max_cost": 520000,
+     "risk_score": 5,
+     "quality_score": 9,
+     "capacity": null
+    },
+    {
+     "name": "Luxury Boutique Resort Function set offered by The Vanya",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 700000,
+     "base_cost": 770000,
+     "max_cost": 900000,
+     "risk_score": 7,
+     "quality_score": 10,
+     "capacity": null
+    },
+    {
+     "name": "Sagar Lawns",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 60000,
+     "base_cost": 67000,
+     "max_cost": 76000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": 150
+    },
+    {
+     "name": "Marine Pearl Banquets",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 126000,
+     "base_cost": 140000,
+     "max_cost": 158000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": 300
+    },
+    {
+     "name": "Vasant Baug Hall",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 209000,
+     "base_cost": 232000,
+     "max_cost": 269000,
+     "risk_score": 3,
+     "quality_score": 6,
+     "capacity": 450
+    },
+    {
+     "name": "The Koliwada Courtyard",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 306000,
+     "base_cost": 340000,
+     "max_cost": 398000,
+     "risk_score": 4,
+     "quality_score": 8,
+     "capacity": 700
+    },
+    {
+     "name": "Aarambh Convention",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 547000,
+     "base_cost": 608000,
+     "max_cost": 707000,
+     "risk_score": 5,
+     "quality_score": 9,
+     "capacity": 1200
+    },
+    {
+     "name": "Sabar Party Plot",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 48000,
+     "base_cost": 53000,
+     "max_cost": 62000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": 150
+    },
+    {
+     "name": "Kesar Farm Lawns",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 95000,
+     "base_cost": 105000,
+     "max_cost": 118000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": 300
+    },
+    {
+     "name": "Heritage Haveli Hall",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 148000,
+     "base_cost": 165000,
+     "max_cost": 188000,
+     "risk_score": 3,
+     "quality_score": 6,
+     "capacity": 450
+    },
+    {
+     "name": "Amaltas Banquets",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 254000,
+     "base_cost": 282000,
+     "max_cost": 328000,
+     "risk_score": 4,
+     "quality_score": 8,
+     "capacity": 700
+    },
+    {
+     "name": "Riverline Convention",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 433000,
+     "base_cost": 481000,
+     "max_cost": 567000,
+     "risk_score": 5,
+     "quality_score": 9,
+     "capacity": 1200
+    },
+    {
+     "name": "Tapi View Party Plot",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 47000,
+     "base_cost": 52000,
+     "max_cost": 60000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": 150
+    },
+    {
+     "name": "Diamond Greens Lawn",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 92000,
+     "base_cost": 102000,
+     "max_cost": 120000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": 300
+    },
+    {
+     "name": "Sneh Milan Hall",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 152000,
+     "base_cost": 168000,
+     "max_cost": 196000,
+     "risk_score": 3,
+     "quality_score": 6,
+     "capacity": 450
+    },
+    {
+     "name": "Suryapur Banquets",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 246000,
+     "base_cost": 273000,
+     "max_cost": 332000,
+     "risk_score": 4,
+     "quality_score": 8,
+     "capacity": 700
+    },
+    {
+     "name": "Dumas Breeze Resort",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 420000,
+     "base_cost": 466000,
+     "max_cost": 553000,
+     "risk_score": 5,
+     "quality_score": 9,
+     "capacity": 1200
+    },
+    {
+     "name": "Gulistan Greens",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 110000,
+     "base_cost": 122000,
+     "max_cost": 147000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": 300
+    },
+    {
+     "name": "Chandni Court Banquets",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 300000,
+     "base_cost": 333000,
+     "max_cost": 402000,
+     "risk_score": 4,
+     "quality_score": 8,
+     "capacity": 700
+    },
+    {
+     "name": "Charbagh Lawns",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 48000,
+     "base_cost": 53000,
+     "max_cost": 62000,
+     "risk_score": 4,
+     "quality_score": 4,
+     "capacity": 150
+    },
+    {
+     "name": "Moti Mahal Banquets",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 100000,
+     "base_cost": 111000,
+     "max_cost": 128000,
+     "risk_score": 4,
+     "quality_score": 5,
+     "capacity": 300
+    },
+    {
+     "name": "Golconda Greens Hall",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 155000,
+     "base_cost": 172000,
+     "max_cost": 200000,
+     "risk_score": 3,
+     "quality_score": 6,
+     "capacity": 450
+    },
+    {
+     "name": "Deccan Orchid Resort",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 256000,
+     "base_cost": 285000,
+     "max_cost": 335000,
+     "risk_score": 4,
+     "quality_score": 8,
+     "capacity": 700
     }
+   ]
+  },
+  "catering": {
+   "pricing_type": "per_guest",
+   "options": [
+    {
+     "name": "Veg Package 1 set offered by BookTheParty",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 300,
+     "base_cost": 330,
+     "max_cost": 380,
+     "risk_score": 5,
+     "quality_score": 3
+    },
+    {
+     "name": "Basic Event set offered by Sukhdev Caterers",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 550,
+     "base_cost": 625,
+     "max_cost": 700,
+     "risk_score": 3,
+     "quality_score": 4
+    },
+    {
+     "name": "Silver Non-Veg set offered by BookTheParty",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 600,
+     "base_cost": 650,
+     "max_cost": 720,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Silver Catering set offered by Mukesh Caterers",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 650,
+     "base_cost": 725,
+     "max_cost": 800,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Silver Event set offered by Aadhya Caterers",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 700,
+     "base_cost": 800,
+     "max_cost": 900,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Silver Event set offered by Sukhdev Caterers",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 750,
+     "base_cost": 850,
+     "max_cost": 950,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Maharani set offered by New Bhojon",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 880,
+     "base_cost": 920,
+     "max_cost": 1000,
+     "risk_score": 2,
+     "quality_score": 6
+    },
+    {
+     "name": "Nawabi set offered by Lemerian",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 899,
+     "base_cost": 945,
+     "max_cost": 1050,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Gold Event set offered by Sukhdev Caterers",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 1000,
+     "base_cost": 1125,
+     "max_cost": 1250,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Panchobyanjan set offered by New Bhojon",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 1100,
+     "base_cost": 1155,
+     "max_cost": 1250,
+     "risk_score": 2,
+     "quality_score": 7
+    },
+    {
+     "name": "Gold Event set offered by Aadhya Caterers",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 1000,
+     "base_cost": 1200,
+     "max_cost": 1400,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Nizam set offered by Lemerian",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 1299,
+     "base_cost": 1365,
+     "max_cost": 1500,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Thakur Barir set offered by New Bhojon",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 1450,
+     "base_cost": 1525,
+     "max_cost": 1650,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Premium Event set offered by Sukhdev Caterers",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 1300,
+     "base_cost": 1550,
+     "max_cost": 1800,
+     "risk_score": 4,
+     "quality_score": 9
+    },
+    {
+     "name": "Elahi set offered by New Bhojon",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 1655,
+     "base_cost": 1740,
+     "max_cost": 1900,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Platinum Event set offered by Aadhya Caterers",
+     "city": "Hyderabad",
+     "demo": false,
+     "min_cost": 1500,
+     "base_cost": 1800,
+     "max_cost": 2200,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Bonedi Barir set offered by New Bhojon",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 2777,
+     "base_cost": 2915,
+     "max_cost": 3150,
+     "risk_score": 4,
+     "quality_score": 10
+    },
+    {
+     "name": "Swaad Sagar Caterers",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 475,
+     "base_cost": 530,
+     "max_cost": 595,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Konkan Rasoi",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 780,
+     "base_cost": 865,
+     "max_cost": 1040,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Shubh Bhoj Caterers",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 1010,
+     "base_cost": 1125,
+     "max_cost": 1285,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Tulsi Feast Co",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 1490,
+     "base_cost": 1655,
+     "max_cost": 2010,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Royal Dawat Kitchen",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 2105,
+     "base_cost": 2335,
+     "max_cost": 2710,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Kathiyawadi Swad Caterers",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 380,
+     "base_cost": 425,
+     "max_cost": 490,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Annapurna Rasoi",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 625,
+     "base_cost": 690,
+     "max_cost": 825,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Mithas Catering",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 785,
+     "base_cost": 870,
+     "max_cost": 1025,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Gurjari Bhoj",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 1115,
+     "base_cost": 1240,
+     "max_cost": 1495,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Rajwadi Thal Co",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 1635,
+     "base_cost": 1815,
+     "max_cost": 2085,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Surti Zaika Caterers",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 340,
+     "base_cost": 380,
+     "max_cost": 450,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Locho and Feast Co",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 580,
+     "base_cost": 645,
+     "max_cost": 785,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Shreeji Rasoi",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 805,
+     "base_cost": 895,
+     "max_cost": 1025,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Mahek Catering",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 1035,
+     "base_cost": 1150,
+     "max_cost": 1365,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Annakut Kitchen",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 1400,
+     "base_cost": 1555,
+     "max_cost": 1810,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Purani Dilli Dawat",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 430,
+     "base_cost": 480,
+     "max_cost": 555,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Saanjh Caterers",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 680,
+     "base_cost": 755,
+     "max_cost": 910,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Kesariya Kitchen",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 1000,
+     "base_cost": 1110,
+     "max_cost": 1260,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Indraprastha Feast Co",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 1230,
+     "base_cost": 1365,
+     "max_cost": 1560,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Marwari Rasoi Co",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 380,
+     "base_cost": 420,
+     "max_cost": 490,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Gulabi Dawat Caterers",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 565,
+     "base_cost": 630,
+     "max_cost": 745,
+     "risk_score": 3,
+     "quality_score": 5
+    },
+    {
+     "name": "Thikana Kitchen",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 760,
+     "base_cost": 845,
+     "max_cost": 955,
+     "risk_score": 3,
+     "quality_score": 6
+    },
+    {
+     "name": "Rajputana Bhoj",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 1065,
+     "base_cost": 1185,
+     "max_cost": 1345,
+     "risk_score": 3,
+     "quality_score": 8
+    },
+    {
+     "name": "Kesar Kunj Catering",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 1545,
+     "base_cost": 1720,
+     "max_cost": 1935,
+     "risk_score": 3,
+     "quality_score": 9
+    }
+   ]
+  },
+  "decor": {
+   "pricing_type": "fixed",
+   "options": [
+    {
+     "name": "Festive Setup set offered by MG Decorators",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 6000,
+     "base_cost": 7000,
+     "max_cost": 9000,
+     "risk_score": 3,
+     "quality_score": 3
+    },
+    {
+     "name": "Premium Event set offered by MG Decorators",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 18000,
+     "base_cost": 22000,
+     "max_cost": 28000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Banquet Hall set offered by MG Decorators",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 20000,
+     "base_cost": 26000,
+     "max_cost": 35000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Floral Starter set offered by Fortunate Events",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 25000,
+     "base_cost": 32000,
+     "max_cost": 45000,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Complete Event set offered by MG Decorators",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 50000,
+     "base_cost": 62000,
+     "max_cost": 80000,
+     "risk_score": 5,
+     "quality_score": 5
+    },
+    {
+     "name": "Stage and Hall set offered by First Look Decoration",
+     "city": "Kolkata",
+     "demo": false,
+     "min_cost": 50000,
+     "base_cost": 65000,
+     "max_cost": 90000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Indoor Event set offered by Mosaic Pro",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 60000,
+     "base_cost": 72000,
+     "max_cost": 95000,
+     "risk_score": 5,
+     "quality_score": 5
+    },
+    {
+     "name": "Indoor Event set offered by Sri Vayuputra Events",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 70000,
+     "base_cost": 82000,
+     "max_cost": 105000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Indoor Event set offered by We Plan For You",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 80000,
+     "base_cost": 95000,
+     "max_cost": 120000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Silver Leaf Indoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 175000,
+     "base_cost": 240000,
+     "max_cost": 350000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Grand Indoor Event set offered by We WOW Weddings",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 200000,
+     "base_cost": 240000,
+     "max_cost": 300000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Silver Leaf Outdoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 350000,
+     "base_cost": 420000,
+     "max_cost": 500000,
+     "risk_score": 6,
+     "quality_score": 8
+    },
+    {
+     "name": "Gold Wrap Indoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 350000,
+     "base_cost": 450000,
+     "max_cost": 600000,
+     "risk_score": 6,
+     "quality_score": 8
+    },
+    {
+     "name": "Signature Design set offered by Panigrahana",
+     "city": "Bengaluru",
+     "demo": false,
+     "min_cost": 500000,
+     "base_cost": 600000,
+     "max_cost": 800000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Gold Wrap Outdoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 500000,
+     "base_cost": 600000,
+     "max_cost": 750000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Platinum Saga Indoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 600000,
+     "base_cost": 750000,
+     "max_cost": 950000,
+     "risk_score": 8,
+     "quality_score": 10
+    },
+    {
+     "name": "Platinum Saga Outdoor set offered by The Fusion Decor",
+     "city": "Delhi",
+     "demo": false,
+     "min_cost": 750000,
+     "base_cost": 900000,
+     "max_cost": 1200000,
+     "risk_score": 8,
+     "quality_score": 10
+    },
+    {
+     "name": "Rangmanch Decor",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 36000,
+     "base_cost": 40000,
+     "max_cost": 45000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Gulmohar Events",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 83000,
+     "base_cost": 92000,
+     "max_cost": 106000,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Utsav Stylists",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 139000,
+     "base_cost": 154000,
+     "max_cost": 175000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Moonlit Stage Co",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 285000,
+     "base_cost": 316000,
+     "max_cost": 380000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Zari Studio",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 537000,
+     "base_cost": 597000,
+     "max_cost": 703000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Toran Decorators",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 27000,
+     "base_cost": 30000,
+     "max_cost": 34000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Navrang Events",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 59000,
+     "base_cost": 66000,
+     "max_cost": 79000,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Bandhani Decor House",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 106000,
+     "base_cost": 117000,
+     "max_cost": 137000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Deepmala Stylists",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 208000,
+     "base_cost": 231000,
+     "max_cost": 274000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Mor Pankh Studio",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 443000,
+     "base_cost": 493000,
+     "max_cost": 580000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Phool Bagh Decorators",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 23000,
+     "base_cost": 26000,
+     "max_cost": 29000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Ambar Events",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 53000,
+     "base_cost": 59000,
+     "max_cost": 71000,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Kinari Decor",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 100000,
+     "base_cost": 111000,
+     "max_cost": 127000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Jhalak Stylists",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 207000,
+     "base_cost": 230000,
+     "max_cost": 278000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Saffron Arch Studio",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 381000,
+     "base_cost": 424000,
+     "max_cost": 493000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Nizami Phool Decor",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 29000,
+     "base_cost": 32000,
+     "max_cost": 38000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Pearl Arch Events",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 63000,
+     "base_cost": 70000,
+     "max_cost": 83000,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Gulzar Stylists",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 120000,
+     "base_cost": 133000,
+     "max_cost": 150000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Sitara Stage Co",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 247000,
+     "base_cost": 275000,
+     "max_cost": 329000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Mehfil Studio",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 474000,
+     "base_cost": 526000,
+     "max_cost": 631000,
+     "risk_score": 6,
+     "quality_score": 9
+    },
+    {
+     "name": "Leheriya Decor",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 24000,
+     "base_cost": 27000,
+     "max_cost": 30000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Hawa Events",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 57000,
+     "base_cost": 63000,
+     "max_cost": 73000,
+     "risk_score": 4,
+     "quality_score": 5
+    },
+    {
+     "name": "Sanganeri Stylists",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 104000,
+     "base_cost": 115000,
+     "max_cost": 139000,
+     "risk_score": 5,
+     "quality_score": 6
+    },
+    {
+     "name": "Jharokha Studio",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 226000,
+     "base_cost": 251000,
+     "max_cost": 285000,
+     "risk_score": 5,
+     "quality_score": 7
+    },
+    {
+     "name": "Amber Arch Co",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 413000,
+     "base_cost": 459000,
+     "max_cost": 529000,
+     "risk_score": 6,
+     "quality_score": 9
+    }
+   ]
+  },
+  "photography": {
+   "pricing_type": "fixed",
+   "options": [
+    {
+     "name": "Aakar Clicks",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 15500,
+     "base_cost": 17000,
+     "max_cost": 19500,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Vistara Frames",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 36500,
+     "base_cost": 40500,
+     "max_cost": 46500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Nayan Studios",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 64000,
+     "base_cost": 71500,
+     "max_cost": 82500,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Tarang Films",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 122000,
+     "base_cost": 135500,
+     "max_cost": 156000,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Vistara Clicks",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 18000,
+     "base_cost": 20000,
+     "max_cost": 24000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Nayan Frames",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 37000,
+     "base_cost": 41000,
+     "max_cost": 46500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Tarang Studios",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 69500,
+     "base_cost": 77000,
+     "max_cost": 91000,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Saanvi Films",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 153000,
+     "base_cost": 170000,
+     "max_cost": 188000,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Nayan Clicks",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 19000,
+     "base_cost": 21500,
+     "max_cost": 25500,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Tarang Frames",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 40500,
+     "base_cost": 45000,
+     "max_cost": 52500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Saanvi Studios",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 70000,
+     "base_cost": 78000,
+     "max_cost": 86000,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Meher Films",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 149000,
+     "base_cost": 165500,
+     "max_cost": 183500,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Tarang Clicks",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 15500,
+     "base_cost": 17000,
+     "max_cost": 19000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Saanvi Frames",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 33500,
+     "base_cost": 37000,
+     "max_cost": 42500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Meher Studios",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 67000,
+     "base_cost": 74500,
+     "max_cost": 88000,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Ira Films",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 135500,
+     "base_cost": 150500,
+     "max_cost": 175000,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Saanvi Clicks",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 15500,
+     "base_cost": 17000,
+     "max_cost": 20000,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Meher Frames",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 34000,
+     "base_cost": 37500,
+     "max_cost": 42500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Ira Studios",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 69000,
+     "base_cost": 77000,
+     "max_cost": 92500,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Kavach Films",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 135000,
+     "base_cost": 150500,
+     "max_cost": 176000,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Meher Clicks",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 15000,
+     "base_cost": 16500,
+     "max_cost": 18500,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Ira Frames",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 33000,
+     "base_cost": 36500,
+     "max_cost": 40500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Kavach Studios",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 67000,
+     "base_cost": 74500,
+     "max_cost": 84500,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Aakar Films",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 135500,
+     "base_cost": 150500,
+     "max_cost": 171500,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Ira Clicks",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 21500,
+     "base_cost": 24000,
+     "max_cost": 28500,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Kavach Frames",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 41500,
+     "base_cost": 46000,
+     "max_cost": 51500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Aakar Studios",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 90000,
+     "base_cost": 100000,
+     "max_cost": 114500,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Vistara Films",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 181500,
+     "base_cost": 202000,
+     "max_cost": 230000,
+     "risk_score": 3,
+     "quality_score": 9
+    },
+    {
+     "name": "Kavach Clicks",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 13500,
+     "base_cost": 15000,
+     "max_cost": 17500,
+     "risk_score": 4,
+     "quality_score": 4
+    },
+    {
+     "name": "Aakar Frames",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 34000,
+     "base_cost": 37500,
+     "max_cost": 42500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Vistara Studios",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 56500,
+     "base_cost": 63000,
+     "max_cost": 71500,
+     "risk_score": 3,
+     "quality_score": 7
+    },
+    {
+     "name": "Nayan Films",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 130500,
+     "base_cost": 145000,
+     "max_cost": 170500,
+     "risk_score": 3,
+     "quality_score": 9
+    }
+   ]
+  },
+  "music": {
+   "pricing_type": "fixed",
+   "options": [
+    {
+     "name": "Tarang Beats",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 9500,
+     "base_cost": 10500,
+     "max_cost": 12000,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Saanvi DJ Services",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 22500,
+     "base_cost": 25000,
+     "max_cost": 27500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Meher Live Band",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 53500,
+     "base_cost": 59500,
+     "max_cost": 66500,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Ira Orchestra",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 112000,
+     "base_cost": 124500,
+     "max_cost": 142500,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Saanvi Beats",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 11500,
+     "base_cost": 12500,
+     "max_cost": 14500,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Meher DJ Services",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 26000,
+     "base_cost": 29000,
+     "max_cost": 33500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Ira Live Band",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 56000,
+     "base_cost": 62000,
+     "max_cost": 71000,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Kavach Orchestra",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 123000,
+     "base_cost": 136500,
+     "max_cost": 154000,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Meher Beats",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 13000,
+     "base_cost": 14000,
+     "max_cost": 17000,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Ira DJ Services",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 27000,
+     "base_cost": 30000,
+     "max_cost": 35500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Kavach Live Band",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 56500,
+     "base_cost": 63000,
+     "max_cost": 71500,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Aakar Orchestra",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 136000,
+     "base_cost": 151000,
+     "max_cost": 176000,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Ira Beats",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 10000,
+     "base_cost": 11000,
+     "max_cost": 13500,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Kavach DJ Services",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 24000,
+     "base_cost": 26500,
+     "max_cost": 30000,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Aakar Live Band",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 56500,
+     "base_cost": 62500,
+     "max_cost": 71000,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Vistara Orchestra",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 113000,
+     "base_cost": 126000,
+     "max_cost": 139500,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Kavach Beats",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 9500,
+     "base_cost": 10500,
+     "max_cost": 12500,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Aakar DJ Services",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 23000,
+     "base_cost": 25500,
+     "max_cost": 29500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Vistara Live Band",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 50000,
+     "base_cost": 56000,
+     "max_cost": 64000,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Nayan Orchestra",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 119500,
+     "base_cost": 132500,
+     "max_cost": 152000,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Aakar Beats",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 10500,
+     "base_cost": 11500,
+     "max_cost": 13500,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Vistara DJ Services",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 22500,
+     "base_cost": 25500,
+     "max_cost": 28000,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Nayan Live Band",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 54500,
+     "base_cost": 60500,
+     "max_cost": 72000,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Tarang Orchestra",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 106500,
+     "base_cost": 118500,
+     "max_cost": 132500,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Vistara Beats",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 14000,
+     "base_cost": 15500,
+     "max_cost": 18500,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Nayan DJ Services",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 30000,
+     "base_cost": 33500,
+     "max_cost": 40000,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Tarang Live Band",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 71500,
+     "base_cost": 79500,
+     "max_cost": 92500,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Saanvi Orchestra",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 144500,
+     "base_cost": 160500,
+     "max_cost": 178000,
+     "risk_score": 5,
+     "quality_score": 9
+    },
+    {
+     "name": "Nayan Beats",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 9000,
+     "base_cost": 10000,
+     "max_cost": 12000,
+     "risk_score": 5,
+     "quality_score": 4
+    },
+    {
+     "name": "Tarang DJ Services",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 21500,
+     "base_cost": 24000,
+     "max_cost": 28500,
+     "risk_score": 4,
+     "quality_score": 6
+    },
+    {
+     "name": "Saanvi Live Band",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 46500,
+     "base_cost": 52000,
+     "max_cost": 61500,
+     "risk_score": 4,
+     "quality_score": 7
+    },
+    {
+     "name": "Meher Orchestra",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 107000,
+     "base_cost": 119000,
+     "max_cost": 134000,
+     "risk_score": 5,
+     "quality_score": 9
+    }
+   ]
+  },
+  "security": {
+   "pricing_type": "fixed",
+   "options": [
+    {
+     "name": "Ira Guard Services",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 6500,
+     "base_cost": 7000,
+     "max_cost": 8500,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Kavach Protection",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 14500,
+     "base_cost": 16000,
+     "max_cost": 18000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Aakar Secure Events",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 34500,
+     "base_cost": 38500,
+     "max_cost": 45500,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Vistara Shield Force",
+     "city": "Ahmedabad",
+     "demo": true,
+     "min_cost": 96000,
+     "base_cost": 106500,
+     "max_cost": 120000,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Kavach Guard Services",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 8500,
+     "base_cost": 9500,
+     "max_cost": 10500,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Aakar Protection",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 16500,
+     "base_cost": 18500,
+     "max_cost": 20500,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Vistara Secure Events",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 39500,
+     "base_cost": 43500,
+     "max_cost": 48000,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Nayan Shield Force",
+     "city": "Bengaluru",
+     "demo": true,
+     "min_cost": 103500,
+     "base_cost": 114500,
+     "max_cost": 130500,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Aakar Guard Services",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 8000,
+     "base_cost": 9000,
+     "max_cost": 10000,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Vistara Protection",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 17500,
+     "base_cost": 19500,
+     "max_cost": 23000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Nayan Secure Events",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 42500,
+     "base_cost": 47500,
+     "max_cost": 55000,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Tarang Shield Force",
+     "city": "Delhi",
+     "demo": true,
+     "min_cost": 112000,
+     "base_cost": 124500,
+     "max_cost": 144500,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Vistara Guard Services",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 7000,
+     "base_cost": 7500,
+     "max_cost": 8500,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Nayan Protection",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 15000,
+     "base_cost": 16500,
+     "max_cost": 20000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Tarang Secure Events",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 37000,
+     "base_cost": 41500,
+     "max_cost": 49500,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Saanvi Shield Force",
+     "city": "Hyderabad",
+     "demo": true,
+     "min_cost": 91500,
+     "base_cost": 101500,
+     "max_cost": 118000,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Nayan Guard Services",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 7000,
+     "base_cost": 7500,
+     "max_cost": 9000,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Tarang Protection",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 15000,
+     "base_cost": 16500,
+     "max_cost": 20000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Saanvi Secure Events",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 32000,
+     "base_cost": 35500,
+     "max_cost": 41000,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Meher Shield Force",
+     "city": "Jaipur",
+     "demo": true,
+     "min_cost": 97500,
+     "base_cost": 108500,
+     "max_cost": 129000,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Tarang Guard Services",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 7000,
+     "base_cost": 8000,
+     "max_cost": 9000,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Saanvi Protection",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 16000,
+     "base_cost": 18000,
+     "max_cost": 21500,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Meher Secure Events",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 33500,
+     "base_cost": 37000,
+     "max_cost": 43500,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Ira Shield Force",
+     "city": "Kolkata",
+     "demo": true,
+     "min_cost": 100000,
+     "base_cost": 111000,
+     "max_cost": 132000,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Saanvi Guard Services",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 9000,
+     "base_cost": 10000,
+     "max_cost": 11500,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Meher Protection",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 21500,
+     "base_cost": 24000,
+     "max_cost": 27500,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Ira Secure Events",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 46000,
+     "base_cost": 51000,
+     "max_cost": 58000,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Kavach Shield Force",
+     "city": "Mumbai",
+     "demo": true,
+     "min_cost": 125500,
+     "base_cost": 139500,
+     "max_cost": 161500,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    },
+    {
+     "name": "Meher Guard Services",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 6000,
+     "base_cost": 6500,
+     "max_cost": 8000,
+     "risk_score": 5,
+     "quality_score": 4,
+     "capacity": 200
+    },
+    {
+     "name": "Ira Protection",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 15500,
+     "base_cost": 17500,
+     "max_cost": 21000,
+     "risk_score": 4,
+     "quality_score": 6,
+     "capacity": 500
+    },
+    {
+     "name": "Kavach Secure Events",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 33500,
+     "base_cost": 37500,
+     "max_cost": 42500,
+     "risk_score": 3,
+     "quality_score": 7,
+     "capacity": 1200
+    },
+    {
+     "name": "Aakar Shield Force",
+     "city": "Surat",
+     "demo": true,
+     "min_cost": 92500,
+     "base_cost": 102500,
+     "max_cost": 119000,
+     "risk_score": 2,
+     "quality_score": 9,
+     "capacity": 5000
+    }
+   ]
   }
+ }
 }

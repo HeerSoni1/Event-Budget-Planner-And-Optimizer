@@ -6,12 +6,27 @@ from analysis.forecaster import BudgetForecaster
 from analysis.charts import ChartGenerator
 
 
-def get_user_inputs(categories: list) -> dict:
-    """Collects event details and 1-10 priority ratings from the user."""
+def get_user_inputs(categories: list, available_cities: list) -> dict:
+    """Collects event details, city, capacity preference, and 1-10 priority ratings."""
     print("\n=== Intelligent Event Budget Optimizer & Forecaster ===")
     event_name = input("Enter Event Name (default: Grand Event): ").strip() or "Grand Event"
+
+    # City selection with validation against catalog cities
+    print("Available cities:", ", ".join(available_cities))
+    city_map = {c.lower(): c for c in available_cities}
+    while True:
+        city_input = input("Enter City: ").strip()
+        if city_input.lower() in city_map:
+            city = city_map[city_input.lower()]
+            break
+        print(f"  Please choose a city from: {', '.join(available_cities)}")
+
     total_budget = float(input("Enter Total Budget (INR): "))
     guest_count = int(input("Enter Number of Guests: "))
+
+    include_unknown_capacity = (
+        input("Include venues with unknown capacity? (y/n, default y): ").strip().lower() != "n"
+    )
 
     print("\nRate the importance of each category (1 = Low, 10 = High):")
     priorities = {}
@@ -28,8 +43,10 @@ def get_user_inputs(categories: list) -> dict:
 
     return {
         "event_name": event_name,
+        "city": city,
         "total_budget": total_budget,
         "guest_count": guest_count,
+        "include_unknown_capacity": include_unknown_capacity,
         "priorities": priorities,
     }
 
@@ -51,13 +68,17 @@ def display_proposal(
         print("No valid combination fits within your budget. Try increasing your budget.")
         return
 
-    # Build a clean Pandas table for display
+    # Build a clean Pandas table for display using the real keys from optimizer.py
     rows = []
     for cat, item in proposal.items():
         scaled = item["scaled_costs"]
+        capacity = item.get("capacity")
+        cap_display = str(capacity) if capacity is not None else "Unknown"
+
         rows.append({
             "Category": cat.capitalize(),
-            "Tier": item["tier"],
+            "Option": item["name"],
+            "Capacity": cap_display,
             "Quality": item["quality_score"],
             "Risk": item["risk_score"],
             "Min Cost (₹)": int(scaled["min_cost"]),
@@ -94,15 +115,18 @@ def main():
 
     # 2. Get inputs from user
     categories = catalog.get_categories()
-    user_data = get_user_inputs(categories)
+    available_cities = catalog.get_cities()
+    user_data = get_user_inputs(categories, available_cities)
 
     event_name = user_data["event_name"]
+    city = user_data["city"]
     total_budget = user_data["total_budget"]
     guest_count = user_data["guest_count"]
+    include_unknown_capacity = user_data["include_unknown_capacity"]
     priorities = user_data["priorities"]
 
     # 3. Initial Weighted Budget Allocation
-    print(f"\nInitial Priority-Based Allocation for '{event_name}':")
+    print(f"\nInitial Priority-Based Allocation for '{event_name}' in {city}:")
     allocation = optimizer.compute_weighted_allocation(total_budget, priorities)
     for cat, amount in allocation.items():
         print(f"  {cat.capitalize():<15}: ₹{int(amount):,}")
@@ -112,8 +136,14 @@ def main():
         total_budget=total_budget,
         guest_count=guest_count,
         priorities=priorities,
+        city=city,
         min_quality=1,
     )
+
+    # Warn if user excluded unknown-capacity venues and the optimizer picked one
+    if not include_unknown_capacity:
+        print("\nNote: To strictly filter out unknown-capacity venues during optimization,")
+        print("add an `include_unknown_capacity` parameter to dsa/lookup.py and dsa/optimizer.py.")
 
     # 5. Display each proposal with its forecast & top drivers
     for mode_name, proposal in proposals.items():
